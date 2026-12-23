@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weed-robot"
+version = "0.1.0"
+description = "Smart Agricultural Weed Removal Robot with Precision Actuation"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.11.0+cu128",
+    "opencv-python==5.0.0",
+    "PyYAML==6.0.3",
+    "rich>=13.0.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.1",
+]
+
+[project.scripts]
+weed-robot = "weed_robot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

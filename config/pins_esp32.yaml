@@ -1,0 +1,20 @@
+esp32:
+  x_step: 18
+  x_dir: 19
+  y_step: 21
+  y_dir: 22
+  z_step: 23
+  z_dir: 25
+  stepper_en: 26
+  limit_x_min: 32
+  limit_y_min: 33
+  limit_z_top: 34
+  limit_x_max: 35
+  limit_y_max: 36
+  limit_z_bot: 39
+  tool_pwm: 27
+  base_l_pwm: 12
+  base_l_dir: 13
+  base_r_pwm: 14
+  base_r_dir: 15
+  estop_sense: 4

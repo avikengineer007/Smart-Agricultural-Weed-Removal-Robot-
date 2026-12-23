@@ -1,0 +1,35 @@
+system:
+  dry_run: true  # Safety: on by default, moves without lowering tool
+  cycle_delay_s: 0.2
+  db_path: "data/robot_logs.sqlite"
+
+tray:
+  width_mm: 600.0
+  height_mm: 400.0
+  gantry_x_min_mm: 0.0
+  gantry_x_max_mm: 450.0
+  gantry_y_min_mm: 0.0
+  gantry_y_max_mm: 350.0
+  z_top_mm: 0.0
+  z_actuate_mm: 25.0
+
+camera:
+  source: "folder"  # "folder" or "usb"
+  folder_path: "data/sim_frames"
+  device_index: 0
+  width_px: 1280
+  height_px: 720
+  min_laplacian_var: 60.0  # Fail-closed blur threshold
+
+safety:
+  min_confidence: 0.65
+  crop_exclusion_radius_mm: 25.0
+  tool_radius_mm: 6.0
+  localization_error_margin_mm: 10.0
+  heartbeat_timeout_ms: 500
+  motion_timeout_ms: 5000
+
+serial:
+  port: "COM3"
+  baudrate: 115200
+  protocol_version: 1
